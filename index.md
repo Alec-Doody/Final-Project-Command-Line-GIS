@@ -19,3 +19,6 @@ sdfs
 <iframe src="testoutput.html" height="500" width="500"></iframe>
 
 You can explore this map as its own webpage [here](testoutput.html).
+
+![All Noise Sensitive Points Shown With Different Variables](FinalProjectPointMultiples)
+![All Variables Shown With a 3 Mile Buffer From Newark Airport](FinalProjectBufferMultiples)
