@@ -39,31 +39,43 @@ Each of these interactive maps has one of the measured quality of life variables
 <br><br>
 
 <b>Poverty Percentage Interactive Map</b><br>
-<iframe src="FinalProjectM1.html" height="500" width="500"></iframe>
+
+<iframe src="FinalProjectM1" height="500" width="500"></iframe>
+
 You can explore this map as its own webpage [here](FinalProjectM1.html).
 <br><br>
 
 <b>Vacant Units Percentage Interactive Map</b><br>
+
 <iframe src="FinalProjectM2.html" height="500" width="500"></iframe>
+
 You can explore this map as its own webpage [here](FinalProjectM2.html).
 <br><br>
 
 <b>Percentage of Renters Interactive Map</b><br>
+
 <iframe src="FinalProjectM3.html" height="500" width="500"></iframe>
+
 You can explore this map as its own webpage [here](FinalProjectM3.html).
 <br><br>
 
 <b>College Graduate Percentage Interactive Map</b><br>
+
 <iframe src="FinalProjectM4.html" height="500" width="500"></iframe>
+
 You can explore this map as its own webpage [here](FinalProjectM4.html).
 <br><br>
 
 <b>No Plumbing Percentage Interactive Map</b><br>
+
 <iframe src="FinalProjectM5.html" height="500" width="500"></iframe>
+
 You can explore this map as its own webpage [here](FinalProjectM5.html).
 <br><br>
 
 <b>Percentage on Food Stamps Interactive Map</b><br>
+
 <iframe src="FinalProjectM6.html" height="500" width="500"></iframe>
+
 You can explore this map as its own webpage [here](FinalProjectM6.html).
 <br><br>
