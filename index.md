@@ -22,9 +22,48 @@ The third dataset I used were two Census TIGER files for both New York and New J
 The three mile buffer was created by making a geodataframe with six points representing each runway endpoint, and then doing a three mile buffer on the layer with those points. The runway takeoff lines buffer was done by first creating the runway lines in geojson.io, in which I took a random sample of five takeoff lines from each direction of each of the two main runways, attempting to get a good and accurate spread of possible takeoff paths from the airport, and stopped mapping them when the plane reached 3,000 feet of altitude. I also created two direct lines out from each direction of the third runway approximately the same distance as the two main runway lines to get to about 3,000 feet of altitude as well; there is no way to search for specific runway takeoffs on FlightRadar24, and flights on that runway were not common enough to be able to easily find one, so I had to take a guess. I then added the geoJSON and did a half mile buffer on them. Finally, I created a ten mile buffer from the center of Newark Airport and did a difference overlay to get the opposite of the buffer shapes. I limited the data to ten miles because of file size and I believed this would be more relevant than taking the whole of both states.
 <br><br>
 
-<iframe src="testoutput.html" height="500" width="500"></iframe>
+<h3><b>Static Maps</b></h3>
 
-You can explore this map as its own webpage [here](testoutput.html).
-
+<b>Noise Sensitive Locations with Different Variable Data</b>
+<br>This small multiples map shows all six quality of life variables spatially joined to the noise sensitive locations.<br><br>
 ![All Noise Sensitive Points Shown With Different Variables](FinalProjectPointMultiples)
+<br><br>
+
+<b>Census Variables Around Newark Airport with a Three Mile Buffer</b>
+<br>This small multiples map shows the measurements of the variables at different tracts around Newark Airport.<br><br>
 ![All Variables Shown With a 3 Mile Buffer From Newark Airport](FinalProjectBufferMultiples)
+<br><br>
+
+<h3><b>Interactive Maps</b></h3>
+Each of these interactive maps has one of the measured quality of life variables with four selectable buffer options: the three mile buffer, the runway lines buffer, and the reverse of each of these. It also shows the noise sensitive points and their measurement for that variable. Each map can be displayed in its own page by clicking the link.
+<br><br>
+
+<b>Poverty Percentage Interactive Map</b><br>
+<iframe src="FinalProjectM1.html" height="500" width="500"></iframe>
+You can explore this map as its own webpage [here](FinalProjectM1.html).
+<br><br>
+
+<b>Vacant Units Percentage Interactive Map</b><br>
+<iframe src="FinalProjectM2.html" height="500" width="500"></iframe>
+You can explore this map as its own webpage [here](FinalProjectM2.html).
+<br><br>
+
+<b>Percentage of Renters Interactive Map</b><br>
+<iframe src="FinalProjectM3.html" height="500" width="500"></iframe>
+You can explore this map as its own webpage [here](FinalProjectM3.html).
+<br><br>
+
+<b>College Graduate Percentage Interactive Map</b><br>
+<iframe src="FinalProjectM4.html" height="500" width="500"></iframe>
+You can explore this map as its own webpage [here](FinalProjectM4.html).
+<br><br>
+
+<b>No Plumbing Percentage Interactive Map</b><br>
+<iframe src="FinalProjectM5.html" height="500" width="500"></iframe>
+You can explore this map as its own webpage [here](FinalProjectM5.html).
+<br><br>
+
+<b>Percentage on Food Stamps Interactive Map</b><br>
+<iframe src="FinalProjectM6.html" height="500" width="500"></iframe>
+You can explore this map as its own webpage [here](FinalProjectM6.html).
+<br><br>
