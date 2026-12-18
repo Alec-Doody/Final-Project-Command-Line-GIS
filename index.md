@@ -78,4 +78,32 @@ You can explore this map as its own webpage [here](FinalProjectM5.html).
 <iframe src="FinalProjectM6.html" height="750" width="1000"></iframe>
 
 You can explore this map as its own webpage [here](FinalProjectM6.html).
+<br><br><br>
+
+<h3><b>Significance Calculations</b></h3><br>
+Each of these calculations was done by finding the total proportion of a variable inside and outside of each buffer, taking the total sample size (in this case I used number of tracts as the sample size for each tract is not given, just the total population, which I believe is an extrapolation and calculation based on a combination of other ACS surveys and not an actual sample size number. However, I believe number of tracts still works because it is a combination of the proportions from tracts inside and outside of the buffer), and running it through a two-sample proportion test calculator to see if the proportion inside the buffer is significantly greater than the proportion outside of it.
 <br><br>
+
+<b>Poverty Percentage Calculations</b><br><br>
+<b>Three Mile Buffer Calculation</b>: The poverty percentage inside of the buffer is significantly greater than the percentage outside of it. With a p-value of 0.036 and a test statistic of 0.05, there is only a 3.6% chance of the proportion within the buffer being equal to or smaller than the one outside the buffer, and thus the null hypothesis can be rejected.<br>
+<b>Takeoff Path Buffer Calculation</b>: The poverty percentage inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.289 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br><br>
+
+<b>Vacancy Percentage Calculations</b><br><br>
+<b>Three Mile Buffer Calculation</b>: The percentage of vacant units inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.625 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br>
+<b>Takeoff Path Buffer Calculation</b>: The percentage of vacant units inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.709 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br><br>
+
+<b>Renter Percentage Calculations</b><br><br>
+<b>Three Mile Buffer Calculation</b>: The percentage of renters inside of the buffer is significantly greater than the percentage outside of it. With a p-value of under 0.001 and a test statistic of 0.05, there is under a 0.1% chance of the proportion within the buffer being equal to or smaller than the one outside the buffer, and thus the null hypothesis can be rejected.<br>
+<b>Takeoff Path Buffer Calculation</b>: The percentage of renters inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.108 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br><br>
+
+<b>College Graduate Percentage Calculations</b><br><br>
+<b>Three Mile Buffer Calculation</b>: The percentage of college graduates inside of the buffer is significantly lower than the percentage outside of it. With a p-value of under 0.001 and a test statistic of 0.05, there is under a 0.1% chance of the proportion within the buffer being equal to or greater than the one outside the buffer, and thus the null hypothesis can be rejected.<br>
+<b>Takeoff Path Buffer Calculation</b>: The percentage of college graduates inside of the buffer is significantly lower than the percentage outside of it. With a p-value of under 0.001 and a test statistic of 0.05, there is under a 0.1% chance of the proportion within the buffer being equal to or greater than the one outside the buffer, and thus the null hypothesis can be rejected.<br><br>
+
+<b>No Plumbing Percentage Calculations</b><br><br>
+<b>Three Mile Buffer Calculation</b>: The percentage of units without plumbing inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.232 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br>
+<b>Takeoff Path Buffer Calculation</b>: The percentage of units without plumbing inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.338 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br><br>
+
+<b>Food Stamps Percentage Calculations</b><br><br>
+<b>Three Mile Buffer Calculation</b>: The percentage of individuals on food stamps inside of the buffer is significantly greater than the percentage outside of it. With a p-value of under 0.022 and a test statistic of 0.05, there is a 2.2% chance of the proportion within the buffer being equal to or less than the one outside the buffer, and thus the null hypothesis can be rejected.<br>
+<b>Takeoff Path Buffer Calculation</b>: The percentage of individuals on food stamps inside of the buffer is not significantly greater than the percentage outside of it. With a p-value of 0.219 and a test statistic of 0.05, the null hypothesis cannot be rejected.<br><br>
